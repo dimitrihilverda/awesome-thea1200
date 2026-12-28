@@ -29,7 +29,7 @@ Projects may appear in several sections, but are maintained once in [the YAML ca
 - [Compatibility Databases](#compatibility)
 - [Community Resources](#community)
 
-Catalogue: **30 unique entries** (including reference and community resources).
+Catalogue: **31 unique entries** (including reference and community resources).
 
 <a id="firmware"></a>
 ## Firmware & Operating Systems
@@ -60,6 +60,8 @@ Catalogue: **30 unique entries** (including reference and community resources).
 
 - **[Amiga Game Selector (AGS)](https://www.amigagameselector.co.uk/)** — Amiga-side game and demo selection environment. Version 3.1 includes a THEA1200 edition; the project's website and announcement are the reference points, not unofficial downloads. 
   *Available · Amiga environment · checked 2026-12-28.* [Source 1](https://www.retro32.com/blogs/articles/amiga-game-selector-for-the-a1200-is-out-now)
+- **[Love Shack Network (LSN)](https://github.com/c2s6gdbty2-lang/love-shack-network/tree/main/amiga/thea1200)** — Reproducible networked Workbench 3.2.3 setup with RTG, Pandory-based Ethernet, SMB 3.1.1 file sharing, remote diagnostics and automated HDF deployment. Preserves stock firmware. 
+  *Community report · Amiga environment · checked 2026-12-28.*
 
 <a id="tools"></a>
 ## Configuration & Utilities
@@ -96,6 +98,8 @@ Catalogue: **30 unique entries** (including reference and community resources).
   *Community report · External hardware · checked 2026-12-28.* [Source 1](https://www.reddit.com/r/TheA1200/comments/1yqh3k9/amigabridge_for_the_a1200/)
 - **[AMIGANAS (ESP32 NAS streaming experiment)](https://www.reddit.com/r/TheA1200/comments/1ypw3pu/ive_managed_to_get_thea1200_loading_games/)** — Author demonstrates NAS-hosted floppy images streamed through an ESP32 presenting a USB device to the original carousel. Public release not established. 
   *Prototype · External hardware · checked 2026-12-28.*
+- **[Love Shack Network (LSN)](https://github.com/c2s6gdbty2-lang/love-shack-network/tree/main/amiga/thea1200)** — Reproducible networked Workbench 3.2.3 setup with RTG, Pandory-based Ethernet, SMB 3.1.1 file sharing, remote diagnostics and automated HDF deployment. Preserves stock firmware. 
+  *Community report · Amiga environment · checked 2026-12-28.*
 - **[THEA1200 Wi-Fi PPP Gateway](https://github.com/DIYTechnologist/thea1200_esp_wifi)** — ESP32-based PPP-to-Wi-Fi gateway for MiamiDX over USB serial, without stock kernel or NAND modifications. Board USB-serial compatibility matters. 
   *Available · External hardware · checked 2026-12-28.*
 
@@ -136,6 +140,8 @@ Catalogue: **30 unique entries** (including reference and community resources).
 
 - **[AmigaNG THEA1200 overview](https://amigang.com/the-a1200/)** — Overview of the system and links to hacks, guides and community discussions. 
   *Community report · Reference · checked 2026-12-28.*
+- **[Love Shack Network (LSN)](https://github.com/c2s6gdbty2-lang/love-shack-network/tree/main/amiga/thea1200)** — Reproducible networked Workbench 3.2.3 setup with RTG, Pandory-based Ethernet, SMB 3.1.1 file sharing, remote diagnostics and automated HDF deployment. Preserves stock firmware. 
+  *Community report · Amiga environment · checked 2026-12-28.*
 - **[Official controller mapping guide](https://retrogames.biz/support/thea1200/controller-configuration/)** — Documentation for custom SDL gamecontrollerdb.txt mappings. 
   *Official · Reference · checked 2026-12-28.*
 - **[Retro Games Ltd. downloads](https://retrogames.biz/downloads/thea1200/)** — Official firmware, WHDLoad support package and other downloads. 

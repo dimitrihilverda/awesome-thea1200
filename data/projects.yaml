@@ -330,3 +330,14 @@ projects:
   installation: reference
   description: German-language community discussion.
   checked: '2026-12-28'
+- id: love-shack-network
+  name: Love Shack Network (LSN)
+  categories:
+  - distributions
+  - hardware-network
+  - guides
+  url: https://github.com/c2s6gdbty2-lang/love-shack-network/tree/main/amiga/thea1200
+  status: community-reported
+  installation: amiga-environment
+  description: Reproducible networked Workbench 3.2.3 setup with RTG, Pandory-based Ethernet, SMB 3.1.1 file sharing, remote diagnostics and automated HDF deployment. Preserves stock firmware.
+  checked: '2026-12-28'
