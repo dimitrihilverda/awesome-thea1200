@@ -23,5 +23,6 @@ These are leads from initial community and AI-assisted research, not verified ca
 | Replacement SBC / FPGA motherboard | Community discussions | Concrete built project in a THEA1200 case, not classic A1200 conversions |
 | Internal floppy mount by RetroArcadeFan | EAB | Exact build log, mount design and whether it differs from the Dan Wood demonstration |
 | AmiFire | AmigaOS browser | Not a THEA1200 softmod. Include only a specific documented integration or adaptation, not general Amiga software. |
+| Ami-Jimmy FPGA replacement board | Kickstart UK Amiga Expo & Community (Facebook) | Drop-in THEA1200 motherboard based on Tang Nano 20K and NanoMig; concept design, availability and source files pending |
 
 Last reviewed: 2026-12-28.
