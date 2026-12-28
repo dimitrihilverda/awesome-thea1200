@@ -1,0 +1,332 @@
+sections:
+  firmware: Firmware & Operating Systems
+  softmods: Softmods & System Extensions
+  frontends: Frontends & Launchers
+  distributions: Amiga Distributions & Workbench
+  tools: Configuration & Utilities
+  recovery: Reverse Engineering & Recovery
+  hardware-internal: Hardware — Internal Modifications & Alternative Boards
+  hardware-network: Hardware — Networking & Storage Bridges
+  hardware-floppy: Hardware — Floppy Drives & Storage
+  hardware-midi: Hardware — Audio & MIDI
+  hardware-input: Hardware — Controllers & Input Devices
+  hardware-fabrication: Hardware — 3D Printing & Accessories
+  guides: Guides & Documentation
+  compatibility: Compatibility Databases
+  community: Community Resources
+projects:
+- id: overberry
+  name: OverBerry
+  categories:
+  - firmware
+  - frontends
+  url: https://github.com/jattree/overberry
+  status: in-development
+  installation: internal-flash
+  description: Replacement OS and bootloader with 64-bit Amiberry, a game library, per-title settings, save states
+    and rewind. No public release yet.
+  checked: '2026-12-28'
+- id: pandory1200
+  name: Pandory1200
+  categories:
+  - softmods
+  url: https://teampandory.itch.io/pandory1200
+  status: released
+  installation: usb-softmod
+  description: Removable USB softmod with RetroArch, newer Amiberry builds, Linux desktop, standalone emulators
+    and network adapters.
+  checked: '2026-12-28'
+- id: omega-carousel
+  name: OMEGA Carousel
+  categories:
+  - frontends
+  - softmods
+  url: https://retroshop.hilverda.eu/tools/omega-carousel/
+  status: beta
+  installation: usb-softmod
+  description: Alternative host-side carousel for own games and demos; ADF-family formats and WHDLoad, artwork and
+    filtering. Version 0.5.1 was tested by the author on firmware 1.0.5. Persistent emulator snapshots are not documented.
+  checked: '2026-12-28'
+- id: amiga-rocket-launcher
+  name: Amiga Rocket Launcher
+  categories:
+  - frontends
+  - tools
+  url: https://github.com/benb-creator/AmigaRocketLauncher
+  status: in-development
+  installation: usb-config
+  description: Rust desktop launcher and USB preparation tool; an Amiga-side version targets THEA1200 Workbench.
+    Real THEA1200 hardware testing is still pending.
+  checked: '2026-12-28'
+- id: ags
+  name: Amiga Game Selector (AGS)
+  categories:
+  - distributions
+  url: https://www.amigagameselector.co.uk/
+  status: released
+  installation: amiga-environment
+  description: Amiga-side game and demo selection environment. Version 3.1 includes a THEA1200 edition; the project's
+    website and announcement are the reference points, not unofficial downloads.
+  checked: '2026-12-28'
+  evidence:
+  - https://www.retro32.com/blogs/articles/amiga-game-selector-for-the-a1200-is-out-now
+- id: configurator
+  name: THEA1200 Configurator & RTGPatch
+  categories:
+  - tools
+  url: https://github.com/RetroIsTheNewBlack/thea1200
+  status: released
+  installation: usb-config
+  description: Browser-based configuration generator, custom machine profiles, RTG patch and networking documentation.
+  checked: '2026-12-28'
+- id: real-floppy
+  name: THEA1200 Real Floppy Drive
+  categories:
+  - tools
+  - hardware-floppy
+  url: https://github.com/szkrawcz/thea1200-real-floppy
+  status: released
+  installation: usb-config
+  description: ADF/config launchers that boot a physical disk through FloppyBridge; tested with Greaseweazle V4.1.
+  checked: '2026-12-28'
+- id: whdload-xml
+  name: Amiberry XML Builder
+  categories:
+  - tools
+  - compatibility
+  url: https://github.com/HoraceAndTheSpider/Amiberry-XML-Builder
+  status: community-reported
+  installation: usb-config
+  description: Upstream WHDLoad game database; community members report using an updated database with stock THEA1200.
+    Back up the original before replacing it.
+  checked: '2026-12-28'
+  evidence:
+  - https://www.reddit.com/r/TheA1200/comments/1yo90i7/psa_the_game_database_in_the_whdload_package_is/
+- id: nand-dump
+  name: THEA1200 logical NAND dump
+  categories:
+  - recovery
+  url: https://github.com/DIYTechnologist/thea1200_dump
+  status: released
+  installation: uart
+  description: Read-only logical NAND extraction with U-Boot and a sacrificial USB drive. Requires UART access and
+    deliberately overwrites the selected USB disk; not a full physical flash backup.
+  checked: '2026-12-28'
+- id: esp-wifi
+  name: THEA1200 Wi-Fi PPP Gateway
+  categories:
+  - hardware-network
+  url: https://github.com/DIYTechnologist/thea1200_esp_wifi
+  status: released
+  installation: external-hardware
+  description: ESP32-based PPP-to-Wi-Fi gateway for MiamiDX over USB serial, without stock kernel or NAND modifications.
+    Board USB-serial compatibility matters.
+  checked: '2026-12-28'
+- id: amigabridge
+  name: AmigaBridge
+  categories:
+  - hardware-network
+  url: https://github.com/gmartijn/AmigaBridge
+  status: community-reported
+  installation: external-hardware
+  description: Raspberry Pi Zero W/Zero 2 W network-to-USB storage bridge with SMB, optional FTP, a transfer queue
+    and a web interface. Author announced it publicly and invited testing.
+  checked: '2026-12-28'
+  evidence:
+  - https://www.reddit.com/r/TheA1200/comments/1yqh3k9/amigabridge_for_the_a1200/
+- id: amiganas
+  name: AMIGANAS (ESP32 NAS streaming experiment)
+  categories:
+  - hardware-network
+  url: https://www.reddit.com/r/TheA1200/comments/1ypw3pu/ive_managed_to_get_thea1200_loading_games/
+  status: prototype
+  installation: external-hardware
+  description: Author demonstrates NAS-hosted floppy images streamed through an ESP32 presenting a USB device to
+    the original carousel. Public release not established.
+  checked: '2026-12-28'
+- id: open1200
+  name: Open1200
+  categories:
+  - hardware-midi
+  url: https://github.com/pinnet/Open1200/blob/main/docs/midi-setup.md
+  status: released
+  installation: external-hardware
+  description: RP2350 USB-serial-to-USB-MIDI bridge with Workbench configuration. Author demonstrates bidirectional
+    MIDI on original firmware. Observe the project's power warnings.
+  checked: '2026-12-28'
+  evidence:
+  - https://github.com/pinnet/Open1200/blob/main/devlog/2026-12-18-octamed-plays-a-modern-synth.md
+- id: c6-bridge
+  name: THEA1200 C6 Bridge
+  categories:
+  - hardware-input
+  url: https://github.com/bendat78/thea1200-c6-bridge
+  status: community-reported
+  installation: external-hardware
+  description: NanoESP32-C6 plus Amiga software forwards keyboard and mouse input to a Bluetooth host; author's
+    hardware test is documented. No internal modifications required.
+  checked: '2026-12-28'
+  evidence:
+  - https://www.reddit.com/r/TheA1200/comments/1yqfw6q/i_turned_my_thea1200_into_a_bluetooth_keyboard/
+- id: greaseweazle
+  name: Greaseweazle + FloppyDriveBridge
+  categories:
+  - hardware-floppy
+  url: https://github.com/RobSmithDev/FloppyDriveBridge
+  status: released
+  installation: external-hardware
+  description: Physical floppy drive integration using compatible flux interfaces. Stock THEA1200 support has been
+    demonstrated through the Real Floppy configuration.
+  checked: '2026-12-28'
+  evidence:
+  - https://github.com/szkrawcz/thea1200-real-floppy
+- id: retrobuddys-floppy
+  name: Retro Buddys Greaseweazle Set
+  categories:
+  - hardware-floppy
+  url: https://www.retrobuddys.com/en/blog/
+  status: commercial
+  installation: external-hardware
+  description: Vendor-documented external 3.5-inch drive kit with Greaseweazle V4.1 and cables.
+  checked: '2026-12-28'
+- id: trumouse-floppy
+  name: TruMouse external floppy drive
+  categories:
+  - hardware-floppy
+  url: https://trumouse.com/
+  status: commercial
+  installation: external-hardware
+  description: External USB floppy drive marketed for original Amiga disks on THEA1200; see vendor specifications
+    for exact functionality.
+  checked: '2026-12-28'
+  evidence:
+  - https://www.generationamiga.com/2026/12/25/new-usb-floppy-drive-lets-thea1200-owners-access-original-amiga-disks/
+- id: internal-floppy
+  name: Internal floppy drive fitment (Dan Wood)
+  categories:
+  - hardware-internal
+  - hardware-floppy
+  url: https://en.amigatronics.com/2026/12/12/dan-wood-thea1200-review-greaseweazle-floppy/
+  status: prototype
+  installation: case-opening
+  description: Demonstrated physical fit inside the case, and operation through Greaseweazle. A finished mounting
+    bracket/eject mechanism was not established.
+  checked: '2026-12-28'
+- id: trumouse-keyboard
+  name: TruMouse internal keyboard-to-USB adapter
+  categories:
+  - hardware-internal
+  - hardware-input
+  url: https://trumouse.com/blog/
+  status: announced
+  installation: case-opening
+  description: Proposed adapter to connect the integrated THEA1200 keyboard to a replacement Raspberry Pi; vendor
+    lists it as coming soon.
+  checked: '2026-12-28'
+- id: trumouse-db9
+  name: TruMouse mouse/joystick adapter
+  categories:
+  - hardware-input
+  url: https://trumouse.com/blog/
+  status: announced
+  installation: external-hardware
+  description: Vendor announced a two-player adapter for classic joysticks and mouse; check individual product release
+    and compatibility.
+  checked: '2026-12-28'
+- id: usb-keyboard
+  name: THEA1200 as a USB keyboard
+  categories:
+  - hardware-internal
+  - hardware-input
+  url: https://www.youtube.com/watch?v=3VT9J5oM-v4
+  status: prototype
+  installation: case-opening
+  description: Wolfgang Kierdorf demonstrates repurposing the built-in keyboard as a USB keyboard. A hardware modification;
+    do not assume it is plug-and-play.
+  checked: '2026-12-28'
+- id: overberry-compat
+  name: OverBerry compatibility reports
+  categories:
+  - compatibility
+  url: https://github.com/jattree/overberry
+  status: in-development
+  installation: reference
+  description: Project-maintained reports covering WHDLoad, floppies, CD32, speed and demos on the experimental
+    OverBerry firmware. Not stock firmware results.
+  checked: '2026-12-28'
+- id: stock-whd-compat
+  name: Stock WHDLoad compatibility thread
+  categories:
+  - compatibility
+  url: https://www.reddit.com/r/TheA1200/comments/1yuyydf/current_list_of_whdload_games_that_do_not_work/
+  status: community-reported
+  installation: reference
+  description: Community reports of game problems and workarounds with direct USB WHDLoad loading. Individual results
+    may depend on configuration.
+  checked: '2026-12-28'
+- id: rgl-support
+  name: Retro Games Ltd. downloads
+  categories:
+  - guides
+  url: https://retrogames.biz/downloads/thea1200/
+  status: official
+  installation: reference
+  description: Official firmware, WHDLoad support package and other downloads.
+  checked: '2026-12-28'
+- id: rgl-controller
+  name: Official controller mapping guide
+  categories:
+  - guides
+  url: https://retrogames.biz/support/thea1200/controller-configuration/
+  status: official
+  installation: reference
+  description: Documentation for custom SDL gamecontrollerdb.txt mappings.
+  checked: '2026-12-28'
+- id: amigang
+  name: AmigaNG THEA1200 overview
+  categories:
+  - guides
+  - community
+  url: https://amigang.com/the-a1200/
+  status: community-reported
+  installation: reference
+  description: Overview of the system and links to hacks, guides and community discussions.
+  checked: '2026-12-28'
+- id: amigatronics
+  name: Amigatronics THEA1200 news
+  categories:
+  - community
+  url: https://en.amigatronics.com/tag/thea1200/
+  status: community-reported
+  installation: reference
+  description: News and technical articles about THEA1200 community projects.
+  checked: '2026-12-28'
+- id: reddit
+  name: r/TheA1200
+  categories:
+  - community
+  url: https://www.reddit.com/r/TheA1200/
+  status: community-reported
+  installation: reference
+  description: Discussion, announcements and user reports for the RGL machine.
+  checked: '2026-12-28'
+- id: eab
+  name: English Amiga Board hacks thread
+  categories:
+  - community
+  url: https://eab.abime.net/showthread.php?p=1839714
+  status: community-reported
+  installation: reference
+  description: Discussion of THEA1200 hacks and modifications; linked by the AmigaNG overview.
+  checked: '2026-12-28'
+  evidence:
+  - https://amigang.com/the-a1200/
+- id: forum64
+  name: Forum64 THEA1200 thread
+  categories:
+  - community
+  url: https://www.forum64.de/index.php?thread/139395-the-a1200-maxi-news-thread/
+  status: community-reported
+  installation: reference
+  description: German-language community discussion.
+  checked: '2026-12-28'
