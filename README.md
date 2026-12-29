@@ -29,7 +29,7 @@ Projects may appear in several sections, but are maintained once in [the YAML ca
 - [Compatibility Databases](#compatibility)
 - [Community Resources](#community)
 
-Catalogue: **32 unique entries** (including reference and community resources).
+Catalogue: **33 unique entries** (including reference and community resources).
 
 <a id="firmware"></a>
 ## Firmware & Operating Systems
@@ -41,6 +41,8 @@ Catalogue: **32 unique entries** (including reference and community resources).
 ## Softmods & System Extensions
 
 - **[Amiga Game Manager](https://github.com/Alan-Mason/Amiga_Game_Manager)** — GPL-3.0 game launcher for WHDLoad and ADF collections, with cover art, favourites, saving and an optional Windows/macOS companion application. Tested on firmware 1.0.5. 
+  *Beta · USB softmod · checked 2026-12-29.*
+- **[FamiOS](https://www.radicadesign.com/famios/thea1200/)** — Modern AmigaOS 3.2 desktop with integrated applications, package management, RTG, OpenGL, USB MIDI and networking. Uses Pandory1200 without modifying stock firmware. Windows installer requires user-provided AmigaOS and Picasso96. Beta 0.5b tested on firmware 1.0. 
   *Beta · USB softmod · checked 2026-12-29.*
 - **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats and WHDLoad, artwork and filtering. Version 0.5.1 was tested by the author on firmware 1.0.5. Persistent emulator snapshots are not documented. 
   *Beta · USB softmod · checked 2026-12-28.*
@@ -64,6 +66,8 @@ Catalogue: **32 unique entries** (including reference and community resources).
 
 - **[Amiga Game Selector (AGS)](https://www.amigagameselector.co.uk/)** — Amiga-side game and demo selection environment. Version 3.1 includes a THEA1200 edition; the project's website and announcement are the reference points, not unofficial downloads. 
   *Available · Amiga environment · checked 2026-12-28.* [Source 1](https://www.retro32.com/blogs/articles/amiga-game-selector-for-the-a1200-is-out-now)
+- **[FamiOS](https://www.radicadesign.com/famios/thea1200/)** — Modern AmigaOS 3.2 desktop with integrated applications, package management, RTG, OpenGL, USB MIDI and networking. Uses Pandory1200 without modifying stock firmware. Windows installer requires user-provided AmigaOS and Picasso96. Beta 0.5b tested on firmware 1.0. 
+  *Beta · USB softmod · checked 2026-12-29.*
 - **[Love Shack Network (LSN)](https://github.com/c2s6gdbty2-lang/love-shack-network/tree/main/amiga/thea1200)** — Reproducible networked Workbench 3.2.3 setup with RTG, Pandory-based Ethernet, SMB 3.1.1 file sharing, remote diagnostics and automated HDF deployment. Preserves stock firmware. 
   *Community report · Amiga environment · checked 2026-12-28.*
 

@@ -351,3 +351,15 @@ projects:
   installation: usb-softmod
   description: GPL-3.0 game launcher for WHDLoad and ADF collections, with cover art, favourites, saving and an optional Windows/macOS companion application. Tested on firmware 1.0.5.
   checked: '2026-12-29'
+- id: famios
+  name: FamiOS
+  categories:
+  - distributions
+  - softmods
+  url: https://www.radicadesign.com/famios/thea1200/
+  status: beta
+  installation: usb-softmod
+  description: Modern AmigaOS 3.2 desktop with integrated applications, package management,
+    RTG, OpenGL, USB MIDI and networking. Uses Pandory1200 without modifying stock firmware.
+    Windows installer requires user-provided AmigaOS and Picasso96. Beta 0.5b tested on firmware 1.0.
+  checked: '2026-12-29'
