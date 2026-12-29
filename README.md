@@ -29,7 +29,7 @@ Projects may appear in several sections, but are maintained once in [the YAML ca
 - [Compatibility Databases](#compatibility)
 - [Community Resources](#community)
 
-Catalogue: **31 unique entries** (including reference and community resources).
+Catalogue: **32 unique entries** (including reference and community resources).
 
 <a id="firmware"></a>
 ## Firmware & Operating Systems
@@ -40,6 +40,8 @@ Catalogue: **31 unique entries** (including reference and community resources).
 <a id="softmods"></a>
 ## Softmods & System Extensions
 
+- **[Amiga Game Manager](https://github.com/Alan-Mason/Amiga_Game_Manager)** — GPL-3.0 game launcher for WHDLoad and ADF collections, with cover art, favourites, saving and an optional Windows/macOS companion application. Tested on firmware 1.0.5. 
+  *Beta · USB softmod · checked 2026-12-29.*
 - **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats and WHDLoad, artwork and filtering. Version 0.5.1 was tested by the author on firmware 1.0.5. Persistent emulator snapshots are not documented. 
   *Beta · USB softmod · checked 2026-12-28.*
 - **[Pandory1200](https://teampandory.itch.io/pandory1200)** — Removable USB softmod with RetroArch, newer Amiberry builds, Linux desktop, standalone emulators and network adapters. 
@@ -48,6 +50,8 @@ Catalogue: **31 unique entries** (including reference and community resources).
 <a id="frontends"></a>
 ## Frontends & Launchers
 
+- **[Amiga Game Manager](https://github.com/Alan-Mason/Amiga_Game_Manager)** — GPL-3.0 game launcher for WHDLoad and ADF collections, with cover art, favourites, saving and an optional Windows/macOS companion application. Tested on firmware 1.0.5. 
+  *Beta · USB softmod · checked 2026-12-29.*
 - **[Amiga Rocket Launcher](https://github.com/benb-creator/AmigaRocketLauncher)** — Rust desktop launcher and USB preparation tool; an Amiga-side version targets THEA1200 Workbench. Real THEA1200 hardware testing is still pending. 
   *In development · USB configuration · checked 2026-12-28.*
 - **[OMEGA Carousel](https://retroshop.hilverda.eu/tools/omega-carousel/)** — Alternative host-side carousel for own games and demos; ADF-family formats and WHDLoad, artwork and filtering. Version 0.5.1 was tested by the author on firmware 1.0.5. Persistent emulator snapshots are not documented. 
